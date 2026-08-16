@@ -1,0 +1,17 @@
+{
+  "number": 301,
+  "name": "tableau-climate-monitor",
+  "title": "Tableau Climate Monitor",
+  "niche": "climate story visualization handoff",
+  "target_user": "data storytellers",
+  "primary_skill": "Tableau",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "monitor a stream of records and surface threshold changes for climate story visualization handoff.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain tableau-climate addresses climate story visualization handoff; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 31,
+  "workflow_index": 1
+}
